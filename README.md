@@ -4,6 +4,12 @@
 
 Everything here works without the internet once you have it. Put it on a memory card, a USB drive or an old laptop, and pass it on.
 
+## Read it now
+
+**[tyrocon.github.io/bible-backup](https://tyrocon.github.io/bible-backup/)**
+
+Pick a language and start reading. You can also put two Bibles side by side.
+
 ## Get all of it
 
 **[Download the whole set (zip, about 140 MB)](https://github.com/Tyrocon/bible-backup/archive/refs/heads/main.zip)**
