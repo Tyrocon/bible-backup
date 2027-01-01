@@ -1,0 +1,110 @@
+3be11eb946f8164ac75517c1812d260380a467a5705194114f70e8036432b79f  ./More languages/About this folder.txt
+1440f874e1e1c12c6920638d70092332534924a84f6662488c4957dc8287cf27  ./Open in any web browser/Arabic - Van Dyck.html
+db4c2049e0745e87f4e4e8dfa5f4baafd1acae9db40b6e791295208bb2059b97  ./Open in any web browser/Cherokee - New Testament.html
+6ac5864a553836374c13d48a4aa3af1030a88be45fd1a6f7c818df62177d9490  ./Open in any web browser/Chinese (Simplified) - Union Version.html
+f1f56d3de177d565233f3ee87d700e3e610763222712bd941bdb00208c8f2f91  ./Open in any web browser/Chinese (Traditional) - Union Version.html
+61774efae531407447359d96fdcdf4396510234e71a3e93140c7de9e345db9b2  ./Open in any web browser/Czech - Kralicka.html
+80453ae211c55bf92f93912f5a90313a9b8aa582f191dbe049a108c1207f6255  ./Open in any web browser/Danish - Danish.html
+2acfd0099a09280da66620450d14340687f368da3ead8f51f08b60196322af9a  ./Open in any web browser/Dutch - Statenvertaling.html
+f38ea3cb194b9121d7202bd7ec13f44fd4e80767d393586417675d6b4868cb81  ./Open in any web browser/English - ASV.html
+cb341b813e5d65a2e184f8273e16cb0de8348cda12b542437a390ed0daafe4b5  ./Open in any web browser/English - BBE.html
+f07defd4439c542b9bec81baa5a632fbac51b24c3ca9dfbb0ad780404b5c8ab3  ./Open in any web browser/English - BSB.html
+efcb6a7fb54d2386194273a5729c938719c61b325e41ccfe70e99503eca6d8d0  ./Open in any web browser/English - Darby.html
+d90ef17dcf0aaca107a42bc267a529662425ff2ce689d238eb866201a2d0260e  ./Open in any web browser/English - Douay-Rheims.html
+1bce07e553dceb8a95748ee0140e369e749690b7a11090156b7cdbc7fe79b174  ./Open in any web browser/English - KJV.html
+8b9d03ea88849b0865d17e0e24f4776961f1365feb8f1287b5440130739e3ad6  ./Open in any web browser/English - WEB.html
+34fac5d1a66491f511b3f11fea7adb093839db6a2520ba989f2ad3793533a367  ./Open in any web browser/Finnish - Finnish.html
+f25149a8ca257e64cf8d47cbe8d5801c2f09e57adce73677950a89d9d8d4dac4  ./Open in any web browser/French - Louis Segond 1910.html
+b674cd0729fc9d449e8cc43e4cfccd0f39ff7ba6e22076c076d9049d38c8a8e7  ./Open in any web browser/German - Luther 1912.html
+43e2917ef94870dff7fff300c6daf0ce8ffd387534f536a87ec4b1bd0625990b  ./Open in any web browser/Greek - New Testament SBLGNT.html
+e43528cef4e11837c111f7bd949a524569e594e3c49cb7f66e94c5ba8c736e07  ./Open in any web browser/Hebrew - Old Testament WLC.html
+f911104f22c6840039186479f2630b411bcda2e704d703b368953f3feadfedb0  ./Open in any web browser/Hungarian - Karoli.html
+72788495c4c810b4df8d23a0c8d231e0603c689ac4dba49049939debc9dab8eb  ./Open in any web browser/Italian - Riveduta.html
+cea7867bf54fb4eab9385346efa2036ee69e1e510fe39d2da1eb41d90d485289  ./Open in any web browser/Japanese - Kougo.html
+2fb8bcc314caf68af01cd82d3446e82a9c62d29d286b71e8c90c08f6e2f0fb30  ./Open in any web browser/Korean - Korean Revised.html
+5115079f82046db0a602949707e93712230e495b66ac97fa5e3cca93fbb33873  ./Open in any web browser/Latin - Vulgate.html
+523a4c7dd8c900e56f635e6753f4036e3f9bcd6c1f1b0af95209d9a2736b7aa2  ./Open in any web browser/Norwegian - Norwegian.html
+ebc3d344c31bd8aacf88b34539db84ff432a6e11c5816ffa3b7962c1f94ebc20  ./Open in any web browser/Polish - Gdanska.html
+d62ecf9713ad5099e5f4e0e49022acbe3feb29f8003be7379b0c9dcfea6ff1b4  ./Open in any web browser/Portuguese - Almeida 1911.html
+fae6fa8e5a4c40e705fa3a04c640432987d75cddb956ad00a7b5ca4be1cde8ff  ./Open in any web browser/Romanian - Cornilescu.html
+8450c8c2ee9862c92ef40be973b5bd9714401f6db38a8658d1e68099f2b675f8  ./Open in any web browser/Russian - Synodal.html
+9cc2ade724e5b3182f13df21132d6fe08614aa8b42d623fd33779b21d64d1401  ./Open in any web browser/Spanish - Reina Valera 1909.html
+60d7238f921efe51c6a58ab3cfd4818c81b7c5df916bffa24b720dca9ffecdc2  ./Open in any web browser/Swedish - Swedish.html
+f7fdd0b9b8c563ae37df2956348f150af41b82c75dfb7b4f5cbb183a61f91abe  ./Open in any web browser/Tagalog - Ang Dating Biblia.html
+eb813ca9edb4846c0d0f7106c8d6c5414525c3b10a2796660674291a1d194ec5  ./Open in any web browser/Vietnamese - Cadman.html
+77e84b3064d7ddfad53646f50590ea0177aec564d32513a5b800a8e3c8b0775b  ./Plain text/Arabic - Van Dyck.txt
+53db28ead6117870c448e4838acbaf995eb1d2e2e9f79af3b9d064b5a2b8af72  ./Plain text/Cherokee - New Testament.txt
+c0dffdfacc93bd5c9cf839177bac49b9dbebd7d5559e0f85bf8f687340f4c12f  ./Plain text/Chinese (Simplified) - Union Version.txt
+2b8b27966862c8ebcff4d2927be5e2c0f01e4c37574fb5f80bb1abeb12c62ca1  ./Plain text/Chinese (Traditional) - Union Version.txt
+9332bc97bb0360396d50545e42c23bd7c9fe60532ea0468401e9d653de0cb8a5  ./Plain text/Czech - Kralicka.txt
+6f74be73364a1edf91ab5b7089ed4b5b2705db47a2468016b494948aedd9447e  ./Plain text/Danish - Danish.txt
+196acd1d00251da46db66ed7fa330b8bcb6156c0a66d859e6e5ee1687ff582d6  ./Plain text/Dutch - Statenvertaling.txt
+a221a7b1b76240f580f0799925cacd6c19370ef023df097c5a81153c3285a1aa  ./Plain text/English - ASV.txt
+225416f1278e099be724b224d4153bf2f30149507b95c2941fb9c54c809fbd2d  ./Plain text/English - BBE.txt
+86e53461fb69d9b8f42ad6b475cea87186a085cb1c70484c34035b3219a54966  ./Plain text/English - BSB.txt
+f9c4e965a8bf514d8c8337fc9843e49c8798d7f5ca7f905352ac8cfd86f2fc8a  ./Plain text/English - Darby.txt
+c00e99b91fc648d8bac1fdbfe2b0ef71fb38b28d1694296807d5bb83a252a6a8  ./Plain text/English - Douay-Rheims.txt
+c6fbb2cc3b1c62429779efb7b11515db20df05865ad3f978ef38d6ca61765d40  ./Plain text/English - KJV.txt
+8b970223e6069d34a3681ff7dee9791b9b27db3d894b587aedfbc0e395608b7f  ./Plain text/English - WEB.txt
+b1175cbdae070213789d47aabb90dda919e4937f1fd63d08839ecbaf1a44d153  ./Plain text/Finnish - Finnish.txt
+aa2348964858696b261e640e5d405f4ae9829f6b528c55e5541120c6f6e54393  ./Plain text/French - Louis Segond 1910.txt
+5453f17beb8a765019f49d3da41db1a134750766dd189bc9550305f570c4d07c  ./Plain text/German - Luther 1912.txt
+6248102b2444fa96d29994315fd32b5bb3bce96210211a78936b4522370fc60b  ./Plain text/Greek - New Testament SBLGNT.txt
+b8f34bfb1ae2e6b528aa21cae0a7af16b6b9bddd3192d3427a559603a97ffb7b  ./Plain text/Hebrew - Old Testament WLC.txt
+3c76fccbf6d6c85f25c732a99e1c2263c5b48103f4bbd1731c8f5c8afae388f9  ./Plain text/Hungarian - Karoli.txt
+aae83e49a0ad53e61e5328d04c7a4f15c938df00fed19df2eb0d1620624c4214  ./Plain text/Italian - Riveduta.txt
+52c78b4464818fe0a20a092ac96272f26b7dd56680fdeb77a56d6bc34d7e8434  ./Plain text/Japanese - Kougo.txt
+26a8d50c840bd1968ab0087635ee490218dc0c5c67ff2780c7359422b1a4a86a  ./Plain text/Korean - Korean Revised.txt
+6bc22a3732ce27c55fdfbe08295ed22479ec92666854038e659a91ee792b5ccf  ./Plain text/Latin - Vulgate.txt
+9332f353f9d1a1cf6ed2bcd3cf5b61c645c2e75e195fea51d50f88242aa5e910  ./Plain text/Norwegian - Norwegian.txt
+2f59fa1ce67d682144f2c3fde475d8967a2a583feb063f7cb6bba9def274a6a8  ./Plain text/Polish - Gdanska.txt
+dc7bf49d1420c804f2bfde3e0b50c76730fef655a3821ba1a1d936a712bd5d09  ./Plain text/Portuguese - Almeida 1911.txt
+f0efcd13775b981f7c89c0fbf712e5099be58671bf4a5eb3d8da4fcdd5e0e08a  ./Plain text/Romanian - Cornilescu.txt
+d749ba65dc24e87752b5e5d48063bd6135f21dba91788b030431fab7d4babede  ./Plain text/Russian - Synodal.txt
+08437949786751148c4dc628b56daa14be8110c20d30bd21af66b8971eb2be93  ./Plain text/Spanish - Reina Valera 1909.txt
+2e3964840eeac71a1ca1e494d3926f3408b919edb5f58443b2d9fbe212864972  ./Plain text/Swedish - Swedish.txt
+96f6ac4573b80d0b0337b3f3dc703c5b44041254b0124fd93a73e7faaec21d71  ./Plain text/Tagalog - Ang Dating Biblia.txt
+901763eb2afc0b53fbc6ddb25121f49aa60b20f08105dec50931a4fe1709631d  ./Plain text/Vietnamese - Cadman.txt
+c80f54de59de2755abf8b3fa065e6648e1530c92984bda2ec20d9fbb39df6064  ./ePub for e-readers/Arabic - Van Dyck.epub
+3bc33e403e17d2c5198d4eb1641bf8c9a12c254e2bbc80c5a2c054399ef9df34  ./ePub for e-readers/Cherokee - New Testament.epub
+070868e7b72d69f4250dae513d01104d9e2eb0c5234302acc738c4c4eeb74550  ./ePub for e-readers/Chinese (Simplified) - Union Version.epub
+ae16bf50ed6ca4b3df4f759f9c0206e81e055ef53bac68d854454f48e19a3d7c  ./ePub for e-readers/Chinese (Traditional) - Union Version.epub
+7cc0ef51355b9d4b5e60bebb407e90f6a773d77f7989b54d3bcde0806f5f824f  ./ePub for e-readers/Czech - Kralicka.epub
+6e3ef96a04750792cc23610f915d67cdcd47589b8124cd43829a05f22ea70a94  ./ePub for e-readers/Danish - Danish.epub
+236d9a65b4e71fe372f176883661aa72a4e537b52f9040338b8f0fdc53b19271  ./ePub for e-readers/Dutch - Statenvertaling.epub
+4d3f5da494ee98dada6fbb5ec94e2295f2708baff5f502eed1022a6ee185b1dc  ./ePub for e-readers/English - ASV.epub
+0d34c10a8dbfff0c83fb84b3be2b5342d155d6636358f5e6cde2aa51e5de6cb6  ./ePub for e-readers/English - BBE.epub
+6e3ed140f1c6830a34956b60af4e573068ef1be96740f1d48dd31e404051d8ef  ./ePub for e-readers/English - BSB.epub
+d15f1eaca4b17fe2de5261e02551de85a695cb55d9548bbe83f6713761a41db7  ./ePub for e-readers/English - Darby.epub
+a1c0b17d0decaefa701c8298ff43fc4400c828234aea542ff36f138d01a1493d  ./ePub for e-readers/English - Douay-Rheims.epub
+5c02a0a56762804bf51aa9bd60beecdc1a35b0b93ce5ef75a6d8badef87d233d  ./ePub for e-readers/English - KJV.epub
+aa9be8afe2ab00299bfdbb498cf84518455edb1f3507ec3ac062bd702011c276  ./ePub for e-readers/English - WEB.epub
+612feedac56e441b0760de697042da180f654c52602fb8cb26bd8bca82926899  ./ePub for e-readers/Finnish - Finnish.epub
+a5a688fbf8c58be5571cb207516ec5e9e958123a3d15559ed1bb83d96d757a14  ./ePub for e-readers/French - Louis Segond 1910.epub
+0afaae413e742e17f1edb25f0c826bd22f17d0e21ea784bb966ce8eda15e4399  ./ePub for e-readers/German - Luther 1912.epub
+a0d65cd54d9a84a71cf987cd57f44a39f08239bf7ef1874babfe0d3f3d017686  ./ePub for e-readers/Greek - New Testament SBLGNT.epub
+727cdc6b5b773ea2bce55bbe7f17d626fa61c073532d1525638f456fe2e07064  ./ePub for e-readers/Hebrew - Old Testament WLC.epub
+76f071fa53d6e71f2988ecb626079e568da286565b90a88c12f426a92aa5834d  ./ePub for e-readers/Hungarian - Karoli.epub
+6f96e7369dff323203f8ebd2ea4897969542843d04b5724fb382dc0b7b57c420  ./ePub for e-readers/Italian - Riveduta.epub
+a8902b51e1c868d1dd9ec4d71030565772b9040009499c6d00cbdfdee7620f98  ./ePub for e-readers/Japanese - Kougo.epub
+83b84f6912c26a8cc65f5fbbdb4ef344d47bdee589bb80142e60e72c561a8f58  ./ePub for e-readers/Korean - Korean Revised.epub
+66c93ec6e87e3aa6f04c340ca006a882b15c78f360a2bce61fed9fca501f1ea2  ./ePub for e-readers/Latin - Vulgate.epub
+ef6acdb0cf56ab1585efaf5334001df50a47a7fe12702693aaacc50fa3acb9c2  ./ePub for e-readers/Norwegian - Norwegian.epub
+43c4dea562b82d24c3ea59107fb7295fe6fdd22bc80da0c0ce1165f575ea7e0e  ./ePub for e-readers/Polish - Gdanska.epub
+7b1c47426d2ce148862990fe7c10bb503517dbd1b2a3b3de4a60450917c64156  ./ePub for e-readers/Portuguese - Almeida 1911.epub
+94b512236a6bb25ffef03d8335ad6875587a6f21899053aebfb71e1cc98b4727  ./ePub for e-readers/Romanian - Cornilescu.epub
+1dff99434e988d00fd4f98d9888f580a1efc303a5bc8b50db4ee4fd223ec4731  ./ePub for e-readers/Russian - Synodal.epub
+b4018b7d44a839371caf9f527e3533a37c7e97d534fc6429480cf5c8c70ac14f  ./ePub for e-readers/Spanish - Reina Valera 1909.epub
+d71cc52cc0f5f45c615f0ba282016791a1ab1f74f8610be7a975003696f83d9a  ./ePub for e-readers/Swedish - Swedish.epub
+8dec730bd725750cdaafcde768993fcd74226678a1e82abd2275a7c84c1cf7ce  ./ePub for e-readers/Tagalog - Ang Dating Biblia.epub
+1103efa18a557a1de19f3f6b1ddbcf003d5ae55a2b8028de9608a7bbd77061dd  ./ePub for e-readers/Vietnamese - Cadman.epub
+7100200e7efbfd734855308926b4f453358c09d06cb2dfb82899c316adb59fb6  ./Check This Copy (Linux).sh
+867499fd307052802d0ae6e550dbd78b1d5b0035f83b9157b35e4ee51eea43d7  ./Check This Copy (Windows).bat
+ced674e767ffd0888ad8eb8f495a3a2307039399dd4036175ed3b465dbdde527  ./Check This Copy (Mac).command
+4f65e188934b7d5e1ac796d1350ed323952e04b914482282ce55fdcba149ec8b  ./Copy to a Card (Linux).sh
+d60f6d733f300a325bc6b8945395a2d4af84ca46e513fcfe5b0298e0d40a87d5  ./Copy to a Card (Windows).bat
+c4754a17c82917953a0d0c814d1597c1a492ce345ef3ef39a79ee527ce0acb52  ./Copy to a Card (Mac).command
+341e49db25e6160209819edd4f3c5e69b4a7c5cec02430631fb6183873f3cddd  ./Get More Languages (Linux).sh
+03df15815e2f745c4c9ddb9846b84a848e709029641c69368fbf3f8f93cb6b5f  ./Get More Languages (Windows).bat
+1a8162d259105a03848376c8d940dc6a4a24e5c78afc67b3c332aeb02b66f834  ./Get More Languages (Mac).command
+9a0ed7d9e4340de6d28ee22f88d4a1f0c86155e9e3dd11a4ea6c24b2ac205c08  ./READ ME.txt

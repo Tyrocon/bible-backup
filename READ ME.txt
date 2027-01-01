@@ -1,0 +1,181 @@
+﻿BIBLE BACKUP
+Made January 1, 2027
+
+HOW TO READ THESE
+  Open in any web browser   Double-click a file. Works on nearly any computer or phone, no internet.
+  ePub for e-readers        For e-readers and book apps, including the Xteink.
+  Plain text                Opens in anything, and should still open decades from now.
+All three folders hold the same Bibles.
+
+THE THREE TOOLS
+  Each one comes in a version for each kind of computer:
+    Mac       ends in (Mac).command   double-click it
+    Windows   ends in (Windows).bat   double-click it
+    Linux     ends in (Linux).sh      open a terminal in this folder and type
+                                      bash "Copy to a Card (Linux).sh"
+  If a Mac blocks it: System Settings > Privacy & Security > Open Anyway.
+  If Windows blocks it: More info > Run anyway.
+
+MAKING A CARD
+  1. Plug in the card.
+  2. Run "Copy to a Card" and pick the card.
+  3. Wait for DONE, then eject it.
+  Format cards as exFAT (Mac, Windows and Linux) or FAT32 (older devices).
+  You can also just drag this whole folder to the card, then run
+  "Check This Copy" from the card.
+
+ONCE A YEAR
+  Plug in each card and run "Check This Copy" from it.
+  Recopy the cards every few years. Memory cards slowly lose data when stored.
+
+MORE LANGUAGES
+  "Get More Languages" downloads 12 more ePubs from eBible.org (needs internet).
+  Some of those are copyrighted but free to share. Don't sell or change them.
+
+GOOD TO KNOW
+  Footnotes and section headings were left out.
+  Each Bible has the 66 books, except: Hebrew is the Old Testament only;
+  Greek and Cherokee are the New Testament only. The extra books in the
+  Douay-Rheims and the Vulgate are not included.
+  Some translations number verses differently, mostly in the Psalms.
+  The Russian Synodal has some longer readings, such as in Esther.
+
+WHAT IS HERE, AND THE RIGHTS
+
+English: King James Version
+  66 books, 31,102 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+English: World English Bible
+  66 books, 31,098 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+English: Berean Standard Bible
+  66 books, 31,086 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+English: American Standard Version (1901)
+  66 books, 31,102 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+English: Darby Bible
+  66 books, 31,102 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+English: Bible in Basic English
+  66 books, 31,102 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+English: Douay-Rheims (1899)
+  66 books, 31,438 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+Spanish: Reina Valera 1909
+  66 books, 31,087 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+French: Louis Segond 1910
+  66 books, 31,169 verses. Public domain.
+  Source: github.com/BibleCorps/FRA-B-LSG1910-PD-UBS
+
+German: Lutherbibel 1912
+  66 books, 31,171 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+Italian: Riveduta
+  66 books, 31,102 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+Portuguese: Almeida Revista e Corrigida (1911)
+  66 books, 31,104 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+Romanian: Cornilescu (corrected)
+  66 books, 31,102 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+Dutch: Statenvertaling
+  66 books, 31,080 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+Danish: Danish Bible (1931, 1907)
+  66 books, 31,170 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+Swedish: Swedish Bible
+  66 books, 31,152 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+Norwegian: Norwegian Bible
+  66 books, 31,169 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+Finnish: Finnish Bible
+  66 books, 31,148 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+Polish: Biblia Gdanska
+  66 books, 31,103 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+Czech: Bible kralicka
+  66 books, 31,172 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+Hungarian: Karoli Bible
+  66 books, 31,171 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+Russian: Synodal Translation
+  66 books, 31,352 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+Chinese (Simplified): Chinese Union Version
+  66 books, 31,100 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+Chinese (Traditional): Chinese Union Version
+  66 books, 31,100 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+Japanese: Kougo (Colloquial)
+  66 books, 31,087 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+Korean: Korean Revised Version
+  66 books, 31,085 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+Vietnamese: Cadman Bible
+  66 books, 31,102 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+Tagalog: Ang Dating Biblia
+  66 books, 31,102 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+Cherokee: Cherokee New Testament
+  27 books, 7,957 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+Arabic: Van Dyck
+  66 books, 31,098 verses. Public domain.
+  Source: eBible.org, via github.com/BibleNLP/ebible
+
+Latin: Clementine Vulgate
+  66 books, 31,434 verses. Public domain.
+  Source: github.com/seven1m/open-bibles
+
+Hebrew: Westminster Leningrad Codex (Old Testament)
+  39 books, 23,213 verses. Public domain.
+  Source: eBible.org, via github.com/BibleNLP/ebible
+
+Greek: SBL Greek New Testament
+  27 books, 7,927 verses. CC BY 4.0. Copyright 2010 Society of Biblical Literature and Logos Bible Software.
+  Source: github.com/LogosBible/SBLGNT
+
+The Greek New Testament is licensed CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/). Keep its credit line when sharing.
+"World English Bible" is a trademark of eBible.org.
+Public domain status is as stated by the sources, for the United States.
+The King James Version has special printing rights in the United Kingdom.
