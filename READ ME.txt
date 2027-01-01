@@ -1,6 +1,11 @@
 ﻿BIBLE BACKUP
 Made January 1, 2027
 
+ONLINE
+  Read in a web browser:             https://tyrocon.github.io/bible-backup/
+  Download again or report mistakes: https://github.com/Tyrocon/bible-backup
+  You don't need the internet to read what's in this folder.
+
 HOW TO READ THESE
   Open in any web browser   Double-click a file. Works on nearly any computer or phone, no internet.
   ePub for e-readers        For e-readers and book apps, including the Xteink.

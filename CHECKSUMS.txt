@@ -107,4 +107,4 @@ c4754a17c82917953a0d0c814d1597c1a492ce345ef3ef39a79ee527ce0acb52  ./Copy to a Ca
 341e49db25e6160209819edd4f3c5e69b4a7c5cec02430631fb6183873f3cddd  ./Get More Languages (Linux).sh
 03df15815e2f745c4c9ddb9846b84a848e709029641c69368fbf3f8f93cb6b5f  ./Get More Languages (Windows).bat
 1a8162d259105a03848376c8d940dc6a4a24e5c78afc67b3c332aeb02b66f834  ./Get More Languages (Mac).command
-9a0ed7d9e4340de6d28ee22f88d4a1f0c86155e9e3dd11a4ea6c24b2ac205c08  ./READ ME.txt
+0f3db7b8b97c4e5a0e19881cbab5acf77a987edd4259dd9307fa89df71ac1bb7  ./READ ME.txt
