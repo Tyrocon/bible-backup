@@ -6,9 +6,9 @@ Everything here works without the internet once you have it. Put it on a memory 
 
 ## Get all of it
 
-**[Download the whole set (139 MB zip)](https://github.com/Tyrocon/bible-backup/releases/latest/download/Bible-Backup.zip)**
+**[Download the whole set (zip, about 140 MB)](https://github.com/Tyrocon/bible-backup/archive/refs/heads/main.zip)**
 
-Unzip it and open the folder called "Open in any web browser." Double-click a Bible and start reading. Nothing to install.
+Unzip it, then open the folder called "Open in any web browser." Double-click a Bible and start reading. Nothing to install.
 
 ## Get just one
 
