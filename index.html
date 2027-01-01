@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bible Backup: read the Bible in 26 languages</title>
+<meta name="description" content="33 Bibles in 26 languages, free to read, download, copy and give away.">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:,">
+<style>
+:root{--bg:#fcfcfb;--ink:#16181c;--dim:#5c626b;--line:#dcdfe3;--red:#a11d1d;--hover:#f0f1f2;--size:1.2rem;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#121417;--ink:#e6e4df;--dim:#9aa0a8;--line:#2d3238;--red:#ef8a80;--hover:#1d2125}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+[hidden]{display:none!important}
+.wrap{max-width:60rem;margin:0 auto;padding:0 1.1rem}
+/* home */
+#home h1{font:600 clamp(2rem,7vw,3.4rem)/1.1 "Iowan Old Style",Palatino,Georgia,"Noto Serif",serif;margin:3.2rem 0 .8rem;max-width:17ch;text-wrap:balance}
+#home .lead{max-width:36rem;color:var(--dim);font-size:1.1rem;margin:0 0 1.5rem}
+#resume{display:inline-block;margin:0 0 1.8rem;padding:.7rem 1.1rem;background:var(--red);color:var(--bg);text-decoration:none;border-radius:4px;font-weight:600}
+.langs{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.langs>li{border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(9rem,15rem) 1fr;gap:.3rem 1.5rem;padding:.55rem 0;align-items:baseline}
+.langs .nat{font:1.35rem/1.4 "Iowan Old Style",Palatino,Georgia,"Noto Serif",serif}
+.langs .en{display:block;color:var(--dim);font-size:.85rem}
+.langs .vers{display:flex;flex-wrap:wrap;gap:0 .2rem;margin-left:-.5rem}
+.langs .vers a{padding:.55rem .5rem;border-radius:4px;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:.25em}
+.langs .vers a:hover{background:var(--hover);text-decoration-color:var(--red)}
+footer{color:var(--dim);font-size:.9rem;padding:2rem 0 3rem;max-width:44rem}
+footer p{margin:.5rem 0}
+@media(max-width:34rem){.langs>li{grid-template-columns:1fr}}
+/* reader */
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:.4rem;padding-top:.5rem;padding-bottom:.5rem;align-items:center}
+select,button{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:4px;min-height:2.6rem;padding:.3rem .6rem;cursor:pointer}
+select:hover,button:hover{background:var(--hover)}
+.bar select{min-width:0;max-width:100%}
+#sB{flex:2 1 9rem}#sK{flex:2 1 7rem}#sC{flex:0 1 4.8rem}#sP{flex:2 1 9rem}
+.home{display:inline-flex;align-items:center;min-height:2.6rem;padding:0 .5rem;font-weight:600;text-decoration:none}
+.sz{display:flex}.sz button{min-width:2.6rem}.sz button+button{margin-left:-1px}
+#text{padding-top:1.6rem;padding-bottom:2rem;font:var(--size)/1.65 "Iowan Old Style",Palatino,Georgia,"Noto Serif","Noto Naskh Arabic","Noto Serif Hebrew",serif}
+#text.one{max-width:40rem}
+#text h1{font-size:1.7em;line-height:1.25;font-weight:600;margin:0 0 .2em}
+#text .sub{font:.9rem/1.4 system-ui,sans-serif;color:var(--dim);margin:0 0 1.2em}
+#text .head{font-style:italic;color:var(--dim);margin:0 0 1em}
+.v{margin:0 0 .35em;overflow-wrap:break-word}
+.v sup{color:var(--red);font:600 .62em/1 system-ui,sans-serif;margin-inline-end:.45em;vertical-align:.55em}
+.two .row{display:grid;grid-template-columns:1fr 1fr;gap:0 2rem}
+.two .row>*{min-width:0}
+@media(max-width:34rem){.two .row{grid-template-columns:1fr;border-bottom:1px solid var(--line);padding:.5rem 0}}
+.turn{display:flex;justify-content:space-between;gap:1rem;padding-bottom:1.5rem}
+.turn a{padding:.7rem 1rem;border:1px solid var(--line);border-radius:4px;text-decoration:none}
+.turn a:hover{background:var(--hover)}
+.note{color:var(--dim)}
+</style>
+</head>
+<body>
+<noscript><p style="padding:1rem">This reader needs JavaScript. You can <a href="https://github.com/Tyrocon/bible-backup">download the Bibles</a> and read them without it.</p></noscript>
+<main id="home" class="wrap" hidden>
+  <h1>Read the Bible in your own language</h1>
+  <p class="lead">33 Bibles in 26 languages. Read them here, or <a href="https://github.com/Tyrocon/bible-backup/archive/refs/heads/main.zip">download them all</a> (about 140 MB) to keep, copy and give away.</p>
+  <a id="resume" hidden></a>
+  <ul class="langs" id="langs"></ul>
+  <footer>
+    <p>This site has no ads, accounts or trackers of its own. It's hosted by GitHub, which can see visits like any web host. Your place and text size are saved only in your own browser.</p>
+    <p>The Bibles are public domain according to their sources, except the Greek New Testament: SBLGNT, copyright 2010 Society of Biblical Literature and Logos Bible Software, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> and converted for this site. "World English Bible" is a trademark of eBible.org.</p>
+    <p><a href="https://github.com/Tyrocon/bible-backup">Sources, card tools and single downloads</a></p>
+  </footer>
+</main>
+<div id="read" hidden>
+  <nav class="bar" aria-label="Choose what to read"><div class="wrap">
+    <a class="home" href="#/">Home</a>
+    <select id="sB" aria-label="Bible"></select>
+    <select id="sK" aria-label="Book"></select>
+    <select id="sC" aria-label="Chapter"></select>
+    <select id="sP" aria-label="Compare with another Bible"></select>
+    <span class="sz"><button id="sm" aria-label="Smaller text">A&minus;</button><button id="lg" aria-label="Larger text">A+</button></span>
+  </div></nav>
+  <main id="text" class="wrap" tabindex="-1"></main>
+  <nav class="wrap turn" aria-label="Chapters"><a id="prev">Previous</a><a id="next">Next</a></nav>
+  <p class="wrap"><a id="dl">Download this Bible (ePub)</a></p>
+</div>
+<script>
+'use strict';
+const $=i=>document.getElementById(i), cache={};
+let D, seq=0;
+const mem={get(k){try{return localStorage.getItem('bb.'+k)}catch(e){return null}},set(k,v){try{localStorage.setItem('bb.'+k,v)}catch(e){}}};
+const el=(t,p,...k)=>{const e=document.createElement(t);for(const a in p||{})a in e?e[a]=p[a]:e.setAttribute(a,p[a]);e.append(...k);return e};
+const bib=i=>D.bibles.find(b=>b.i===i), book=(b,k)=>b.b.find(x=>x[0]===k);
+const link=(b,k,c,p)=>'#/'+[b,k,c].concat(p?[p]:[]).join('/');
+const label=b=>b.l==='English'?b.t:b.n+' · '+b.l;
+const load=(b,k)=>cache[b+k]||(cache[b+k]=fetch('data/'+b+'/'+k+'.json').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{delete cache[b+k];throw e}));
+let size=Math.min(2,Math.max(.9,parseFloat(mem.get('size'))||1.2));
+const setSize=s=>{size=Math.min(2,Math.max(.9,Math.round(s*10)/10));document.documentElement.style.setProperty('--size',size+'rem');mem.set('size',size)};
+function home(){
+  $('read').hidden=true;$('home').hidden=false;document.title='Bible Backup: read the Bible in 26 languages';
+  const last=mem.get('last'),m=last&&last.split('/'),b=m&&bib(m[1]),k=b&&book(b,m[2]);
+  $('resume').hidden=!k;if(k){$('resume').href=last;$('resume').textContent='Continue: '+k[1]+' '+m[3]}
+  if($('langs').children.length)return;
+  const g=new Map();for(const b of D.bibles){if(!g.has(b.l))g.set(b.l,[]);g.get(b.l).push(b)}
+  for(const [l,bs] of g){
+    const v=el('span',{className:'vers'});
+    for(const b of bs)v.append(el('a',{href:link(b.i,book(b,'JHN')?'JHN':b.b[0][0],1)},b.t));
+    const n=el('span',{},el('span',{className:'nat',lang:bs[0].c},bs[0].n));if(bs[0].n!==l)n.append(el('span',{className:'en'},l));
+    $('langs').append(el('li',{},n,v));
+  }
+}
+function fill(s,list,cur){s.replaceChildren(...list.map(([v,t])=>el('option',{value:v},t)));s.value=cur}
+const verse=(b,x)=>{const e=el('p',{className:'v',lang:b.c,dir:b.r?'rtl':'ltr'});if(x)e.append(el('sup',{},x[0]),x[1]);return e};
+async function read(bi,ki,ci,pi){
+  const me=++seq,b=bib(bi)||D.bibles[0];let k=book(b,ki)||b.b[0];let c=+ci;if(!k[2].includes(c))c=k[2][0];
+  const p=pi&&pi!==b.i?bib(pi):null,pk=p&&book(p,k[0]);
+  $('home').hidden=true;$('read').hidden=false;
+  fill($('sB'),D.bibles.map(x=>[x.i,label(x)]),b.i);
+  fill($('sK'),b.b.map(x=>[x[0],x[1]===D.en[x[0]]?x[1]:x[1]+' ('+D.en[x[0]]+')']),k[0]);
+  fill($('sC'),k[2].map(x=>[x,x]),c);
+  fill($('sP'),[['','Compare with…']].concat(D.bibles.filter(x=>x!==b).map(x=>[x.i,label(x)])),p?p.i:'');
+  const seqn=b.b.flatMap(x=>x[2].map(y=>[x[0],y,x[1]])),at=seqn.findIndex(x=>x[0]===k[0]&&x[1]===c);
+  for(const [id,o,w] of [['prev',-1,'← '],['next',1,'']]){const n=seqn[at+o];$(id).style.visibility=n?'':'hidden';if(n){$(id).href=link(b.i,n[0],n[1],p&&p.i);$(id).textContent=o<0?w+n[2]+' '+n[1]:n[2]+' '+n[1]+' →'}}
+  $('dl').href='https://github.com/Tyrocon/bible-backup/raw/main/'+encodeURIComponent('ePub for e-readers')+'/'+encodeURIComponent(b.f+'.epub');
+  document.title=k[1]+' '+c+' · '+b.t;
+  const T=$('text');T.className='wrap '+(pk?'two':'one');T.setAttribute('aria-busy','true');
+  try{
+    const [x,y]=await Promise.all([load(b.i,k[0]),pk?load(p.i,k[0]):null]);if(me!==seq)return;
+    const ch=x.find(z=>z[0]===c),out=[el('h1',{lang:b.c,dir:b.r?'rtl':'ltr'},k[1]+' '+c),el('p',{className:'sub'},b.l+': '+b.t+(pk?'  |  '+p.l+': '+p.t:''))];
+    if(ch[1])out.push(el('p',{className:'head',lang:b.c,dir:b.r?'rtl':'ltr'},ch[1]));
+    if(p&&!pk)out.push(el('p',{className:'note'},p.t+" doesn't have this book."));
+    if(pk){
+      const o=(y.find(z=>z[0]===c)||[0,'',[]])[2],q=v=>parseInt(v[0]),L=new Map();
+      ch[2].forEach(v=>{const n=q(v);L.has(n)?L.get(n)[0].push(v):L.set(n,[[v],[]])});
+      o.forEach(v=>{const n=q(v);L.has(n)?L.get(n)[1].push(v):L.set(n,[[],[v]])});
+      [...L.keys()].sort((a,d)=>a-d).forEach(n=>{const r=L.get(n);out.push(el('div',{className:'row'},el('div',{},...r[0].map(v=>verse(b,v))),el('div',{},...r[1].map(v=>verse(p,v)))))});
+      out.push(el('p',{className:'note sub'},'Verse numbers can differ a little between translations.'));
+    }else ch[2].forEach(v=>out.push(verse(b,v)));
+    T.replaceChildren(...out);mem.set('last',link(b.i,k[0],c,p&&p.i));
+  }catch(e){if(me===seq)T.replaceChildren(el('p',{},"This chapter couldn't load. Check your connection and try again. "),el('button',{onclick:route},'Try again'))}
+  T.removeAttribute('aria-busy');window.scrollTo(0,0);
+}
+function route(){const m=location.hash.split('/').slice(1);m[0]?read(...m):(home(),window.scrollTo(0,0))}
+const go=(...a)=>{location.hash=link(...a)};
+const cur=()=>[$('sB').value,$('sK').value,$('sC').value,$('sP').value];
+for(const i of['sB','sC','sP'])$(i).onchange=()=>go(...cur());
+$('sK').onchange=()=>{const a=cur();a[2]=1;go(...a)};
+$('sm').onclick=()=>setSize(size-.1);$('lg').onclick=()=>setSize(size+.1);
+addEventListener('keydown',e=>{if($('read').hidden||e.metaKey||e.ctrlKey||e.altKey||/SELECT|INPUT/.test(e.target.tagName))return;const a=e.key==='ArrowLeft'?$('prev'):e.key==='ArrowRight'?$('next'):null;if(a&&a.style.visibility!=='hidden')a.click()});
+setSize(size);
+fetch('data/index.json').then(r=>r.json()).then(d=>{D=d;addEventListener('hashchange',route);route()}).catch(()=>{$('home').hidden=false;$('langs').replaceChildren(el('li',{},"The list of Bibles couldn't load. Refresh the page to try again."))});
+</script>
+</body>
+</html>
